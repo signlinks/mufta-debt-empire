@@ -22,6 +22,11 @@ const outstandingEntries = [
         description: "Lunch",
         period: "Yesterday",
         amount: 280
+    },
+    {
+        description: "Lunch",
+        period: "Today",
+        amount: 290
     }
 ];
 
